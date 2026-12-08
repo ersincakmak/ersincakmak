@@ -12,7 +12,6 @@ Both are type-safe and work with React Navigation 5, 6 and 7.
 ## Now
 
 - Mobile Developer (React Native) at Innovance Consultancy
-- Building with Swift on the side
 
 ## Tech
 
